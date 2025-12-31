@@ -1,0 +1,101 @@
+/* Base layout */
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: #f2f4f7;
+    margin: 0;
+    padding: 15px 25px;
+    color: #2f2f2f;
+}
+
+/* Headings style */
+h1, h2, h3 {
+    color: #3a3a3a;
+    margin-bottom: 10px;
+}
+
+/* Links styling */
+a {
+    color: #0d6efd;
+    text-decoration: none;
+    margin-right: 12px;
+    transition: 0.2s ease-in-out;
+}
+
+a:hover {
+    text-decoration: underline;
+    opacity: 0.85;
+}
+
+/* Form container */
+form {
+    background: #ffffff;
+    padding: 22px;
+    border-radius: 10px;
+    max-width: 520px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    margin-bottom: 25px;
+}
+
+/* Form inputs */
+form input[type="text"],
+form input[type="email"],
+form input[type="submit"] {
+    width: 100%;
+    padding: 11px;
+    margin-bottom: 14px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+/* Submit button */
+form input[type="submit"] {
+    background-color: #198754;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+form input[type="submit"]:hover {
+    background-color: #157347;
+}
+
+/* Table layout */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+table th,
+table td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+table th {
+    background-color: #0d6efd;
+    color: #ffffff;
+}
+
+/* Action links inside table */
+table a {
+    color: #0d6efd;
+}
+
+table a:hover {
+    text-decoration: underline;
+}
+
+/* Spacing helpers */
+a,
+form,
+table {
+    margin-top: 12px;
+}
